@@ -1,0 +1,8 @@
+{
+  "scope": "拥有字符串键的哈希集合，支持插入、包含和删除，单键最长 127 字节。",
+  "domain": "三个小键的全部插入顺序，重复键和缺失删除。",
+  "mutant": [
+    "fn add(s: Set&, key: const u8[:]) -> bool { if key.len > 127 { return false; } let k: u8[..127] = key; return insert(s.items, k, true); }",
+    "fn add(s: Set&, key: const u8[:]) -> bool { if key.len > 127 { return false; } let k: u8[..127] = key; return !insert(s.items, k, true); }"
+  ]
+}
