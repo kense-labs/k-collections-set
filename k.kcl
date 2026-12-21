@@ -1,6 +1,6 @@
 package {
     name = "collections_set"
-    version = "0.2.2"
+    version = "0.3.0"
     license = "MIT"
     edition = "2026"
     description = "K0081 K 哈希集合 (基础库 / 集合与索引)"

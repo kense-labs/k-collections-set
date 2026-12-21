@@ -3,9 +3,13 @@
 建议导入名为 `collections_set`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-insert(key)
-contains(key)
-remove(key)
+add(s, key) -> bool
+has(s, key) -> bool
+erase(s, key) -> bool
+size(s) -> i64
+is_empty(s) -> bool
+clear(s)
+toggle(s, key) -> bool
 ```
 
 | 契约 | 含义 |
